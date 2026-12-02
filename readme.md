@@ -192,6 +192,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Persana AI MCP](https://persana.ai/persana-mcp) - **Official.** Lead enrichment plus AI-driven sales agents drawing on many data sources, since shut down. Acquired.
 - [Reply.io MCP](https://reply.io/mcp/) - **Official.** Outbound sales software where an AI rep runs email, call, and social sequences.
 - [Reprise MCP](https://www.reprise.com/platform/mcp) - **Official.** Copies your product's front end into realistic demo setups that sales engineers tailor for each buyer.
+- [Revenue Scout MCP](https://github.com/akii-technologies/revenue-scout-plugins/blob/main/server.json) - **Official.** Lets sales teams review saved buyer-intent leads with their original public posts and prepare drafts for human review and posting. Connects through a hosted Streamable HTTP endpoint using OAuth or a scoped API key.
 - [Salesfinity MCP](https://docs.salesfinity.ai/mcp/overview) - **Official.** Dialer that calls many prospects at once, coaches reps live, and logs calls in the CRM.
 - [Salesforge.ai MCP](https://help.salesforge.ai/en/articles/10333582-salesforge-mcp-server-with-claude-for-cold-email-and-linkedin-outreach) - **Official.** Outbound AI rep called Agent Frank, backed by the company's own cold email sending setup.
 - [Saleshandy MCP](https://www.saleshandy.com/mcp) - **Official.** Runs cold email follow-ups at volume and flags spam risk ahead of each send.
