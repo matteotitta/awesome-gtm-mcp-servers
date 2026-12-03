@@ -316,6 +316,7 @@ Google and Meta now run official servers. LinkedIn Ads is still community-only. 
 - [Moloco MCP](https://developer.moloco.cloud/docs/mcp-getting-started) - **Official.** Machine learning ad buying for apps and connected TV, plus tools for retailer ad networks.
 - [Omneky MCP](https://www.omneky.com/mcp) - **Official.** Paid social marketers feed in one brief and get videos, ad images, and creator-style clips back.
 - [Permutive MCP](https://docs.permutive.com/api/mcp/get_cohort_detail) - **Official.** Publisher audience tool that targets and measures ads without third-party cookies.
+- [Qonvert Connect](https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/blob/main/guides/connect-qonvert.md) - **Official.** Qonvert Marketing AI's hosted MCP for reviewing existing Google Ads campaigns. The setup guide explains account OAuth and scoped reporting, with a public campaign-link check and an open checklist for comparing spend, recorded conversions, and search terms before proposing changes for human approval.
 - [Supermetrics MCP](https://mcp.supermetrics.com) - **Official.** Copies campaign numbers from every ad account into spreadsheets or BI tools for marketing reports.
 - [Synter MCP](https://docs.synterai.com/mcp/configuration) - **Official.** Hooks AI agents up to your ad accounts to run campaigns within set budgets and approvals.
 - [Tofu MCP](https://ads.tofuhq.com/mcp/setup) - **Official.** Writes tailored ads, emails, and web pages for each account in a B2B campaign.
