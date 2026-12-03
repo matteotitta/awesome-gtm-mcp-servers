@@ -14,6 +14,8 @@ The vendor servers added in this edition come from the [GTM Index](https://adamg
 
 GitHub entries were re-checked against the live GitHub API on 2026-11-11, and every link was checked the same day. 41 vendor sites block automated checks, so a sample of those was opened by hand. For the vendor servers added from the GTM Index, what was checked is that the vendor's MCP page loads, not every claim on it. Entries are alphabetical within each section. Servers marked **Official** are vendor-maintained; everything else is community-built.
 
+![awesome-gtm-mcp-servers](.github/social-card.png)
+
 ## Contents
 
 - [CRM](#crm)
