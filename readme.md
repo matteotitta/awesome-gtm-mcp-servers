@@ -181,6 +181,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Lensmor MCP](https://api.lensmor.com/mcp/overview) - **Official.** Event prospecting tool that lists who exhibits or attends a trade show, with decision-maker contacts.
 - [MarketBetter AI MCP](https://marketbetter.ai/mcp) - **Official.** Names anonymous site visitors, ranks their buying intent, then drafts emails and call notes for reps.
 - [Microsoft Dynamics 365 Sales MCP](https://dynamics.microsoft.com/mcp) - **Official.** Microsoft's enterprise CRM, where built-in agents qualify leads and warn sales leaders about risky deals.
+- [MimikFlow MCP](https://mimikflow.com/features/mcp) - **Official.** AI SDR that surfaces hot leads with dated buying signals, post engagers and profile visitors, then works them over LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings.
 - [Minoa MCP](https://www.minoa.io/mcp) - **Official.** Drafts ROI cases from CRM and call data, then checks the promised value after purchase.
 - [Mixmax MCP](https://www.mixmax.com/mcp-server-guide) - **Official.** Adds sequences, meeting booking, and email tracking right inside Gmail for sales reps.
 - [Navattic MCP](https://docs.navattic.com/mcp) - **Official.** Makes clickable product tours with no code that reps can send to buyers.
