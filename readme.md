@@ -297,6 +297,7 @@ Google and Meta now run official servers. LinkedIn Ads is still community-only. 
 - [ads-mcp](https://github.com/amekala/ads-mcp) - Cross-platform server covering Google, Meta, LinkedIn, and TikTok Ads with 100+ tools for campaign creation, performance analysis, keyword research, and budget optimisation. Actively maintained; no licence declared. 105 stars.
 - [Adverity MCP](https://docs.adverity.com/guides/mcp/mcp-setup.html) - **Official.** Gathers ad spend and campaign data from many sources and tidies it up for reporting.
 - [AppsFlyer MCP](https://www.appsflyer.com/products/agentic-ai/mcp/) - **Official.** Tells mobile marketers which ads bring in app downloads and sends users to the correct screen.
+- [Cogny MCP](https://cogny.com/docs/mcp) - **Official.** Hosted server that connects an agent to Google, Meta, LinkedIn and TikTok ad accounts plus GA4 and Search Console, with read and write tools and a measured result for each change.
 - [Demandbase MCP](https://developer.demandbase.com/docs/mcp) - **Official.** ABM software that flags companies showing buying interest, then points ads and rep outreach their way.
 - [Factors.ai MCP](https://www.factors.ai/scout/mcp) - **Official.** Spots accounts ready to buy, names the visitors, credits touchpoints, and kicks off ABM campaigns.
 - [Fibbler MCP](https://www.fibbler.co/docs/mcp/getting-started) - **Official.** Connects Google and LinkedIn ad activity to pipeline, then nudges reps when accounts get hot.
