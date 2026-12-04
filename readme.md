@@ -233,6 +233,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Gamma MCP](https://developers.gamma.app/mcp/gamma-mcp-server) - **Official.** Turns a prompt into on-brand slides, docs and web pages you then edit by chatting.
 - [GrowthX MCP](https://growthx.ai/docs/product/admin/mcp-server) - **Official.** Content teams use its AI agents to write and publish pages that AI answers cite.
 - [HeyGen MCP](https://heygen.com/mcp) - **Official.** Makes presenter videos from a script, with voice cloning and lip-matched translation for marketing teams.
+- [Kling AI MCP](https://kling.ai/app/mcp/guide) - **Official**, hosted at `https://kling.ai/mcp/plugin`. Video and image generation and editing for creative and paid-social teams, with motion control and reusable subject Elements, also listed in Claude and Google Antigravity.
 - [Lightsage MCP](https://lightsage.com/leaderboard/claudecode/mcp) - **Official.** Shows devtool marketers whether coding assistants suggest their product and how their docs compare to rivals.
 - [Limy AI MCP](https://docs.getlimy.ai/mcp/limy-mcp-server) - **Official.** Shows brands how they come up in ChatGPT-style answers and how to improve it.
 - [Local Falcon MCP](https://www.localfalcon.com/features/mcp) - **Official.** Tracks local map rankings store by store and now checks brand visibility in ChatGPT and Gemini.
