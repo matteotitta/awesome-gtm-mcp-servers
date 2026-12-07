@@ -179,6 +179,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Leadgenerator.io MCP](https://www.leadgenerator.io/mcp) - **Official.** Agents pick prospects, write and send cold emails from warmed inboxes, and book calls for sellers.
 - [Lemlist MCP](https://developer.lemlist.com/mcp/lemlist-agent) - **Official.** Outbound sequences over email and LinkedIn with inbox warmup and a lead database built in.
 - [Lensmor MCP](https://api.lensmor.com/mcp/overview) - **Official.** Event prospecting tool that lists who exhibits or attends a trade show, with decision-maker contacts.
+- [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) - **Official.** LinkedIn and email outreach from an AI assistant: build campaigns, triage replies in the unified inbox, manage leads, and pull reports through 133 tools. Hosted Streamable HTTP server with OAuth 2.1 or API key sign-in, and it needs a LinkedCamp plan with API access (Pro or Agency).
 - [MarketBetter AI MCP](https://marketbetter.ai/mcp) - **Official.** Names anonymous site visitors, ranks their buying intent, then drafts emails and call notes for reps.
 - [Microsoft Dynamics 365 Sales MCP](https://dynamics.microsoft.com/mcp) - **Official.** Microsoft's enterprise CRM, where built-in agents qualify leads and warn sales leaders about risky deals.
 - [Minoa MCP](https://www.minoa.io/mcp) - **Official.** Drafts ROI cases from CRM and call data, then checks the promised value after purchase.
