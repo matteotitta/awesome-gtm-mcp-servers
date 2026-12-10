@@ -102,6 +102,7 @@ GitHub entries were re-checked against the live GitHub API on 2026-11-11, and ev
 - [Klue MCP](https://github.com/kluein/klue-mcp-public) - **Official.** Collects competitor news from many sources and your reps, then packages it as sales battlecards.
 - [Kooperativa.io MCP](https://docs.kooperativa.io/mcp) - **Official.** Person and company records for RevOps, with alerts when someone switches jobs or headcount moves.
 - [LeadMagic MCP](https://leadmagic.io/solutions/mcp) - **Official.** Pulls checked emails and mobiles for GTM teams, billing only for results that work.
+- [Leadsets MCP](https://www.leadsets.ai/docs/mcp) - **Official**, hosted at `mcp.leadsets.ai`. Searches people and companies, enriches records, verifies work emails and scrapes company sites and careers pages through eight tools, with OAuth sign-in. Free plan of 1,000 free enrichments plus 100 free search records, no card; paid plans start at $29/mo.
 - [Leadspace MCP](https://www.leadspace.com/solutions/leadspace-mcp) - **Official.** Scores how well each account matches your ICP, then syncs those scores to Salesforce or Marketo.
 - [Limadata MCP](https://limadata.com/mcp) - **Official.** Developer data service covering people, companies and buying signals, with alerts on job moves and funding.
 - [Linkup MCP](https://docs.linkup.so/pages/integrations/mcp/mcp) - **Official.** Web search service that answers from vetted sources with citations, for grounding AI agents.
