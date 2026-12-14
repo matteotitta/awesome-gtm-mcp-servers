@@ -93,6 +93,7 @@ GitHub entries were re-checked against the live GitHub API on 2026-11-11, and ev
 - [Floqer MCP](https://floqer.com/docs/mcp/getting-started) - **Official.** Fills CRM gaps from many data sources and starts routing or outreach when accounts change.
 - [FullContact MCP](https://www.fullcontact.com/mcp/) - **Official.** Identity matching that ties a person's various emails, phones, and devices into one customer record. Acquired.
 - [FullEnrich MCP](https://fullenrich.com/mcp) - **Official.** Checks 20+ data vendors in turn to find working emails and mobile numbers for outbound teams.
+- [Graviola MCP](https://graviola.dev/docs/connect-your-ai) - **Official, hosted.** Provides professional people search and available work contact data through MCP and REST API for recruiting and B2B prospecting workflows. GTM operators can connect an AI client with OAuth, review evidence, organize shortlists, and prepare authorized outreach within workspace permissions and plan limits.
 - [Hunter MCP](https://hunter.io/mcp) - **Official**, hosted at `mcp.hunter.io/mcp`. Email finding and verification, with OAuth or an API key. Hunter archived its earlier local repo, `hunter-io/hunter-mcp`, in favour of this remote server.
 - [Icypeas MCP](https://www.icypeas.com/integrations/mcp) - **Official.** Finds and checks work email addresses, often used as one step in an enrichment chain.
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp-text) - **Official.** Merges data from over a thousand marketing sources so analysts and AI agents can ask questions.
