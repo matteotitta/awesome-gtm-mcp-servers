@@ -49,6 +49,7 @@ Every entry was verified against the live GitHub API or the vendor's own docs on
 - [apollo-io-mcp-server](https://github.com/lkm1developer/apollo-io-mcp-server) - TypeScript community server wrapping the Apollo.io API. Stale since April 2025; prefer the official hosted server. MIT. 40 stars.
 - [clay-mcp](https://github.com/mesh/clay-mcp) - The only Clay server found. Clay publishes no official MCP server and `mcp.clay.com` does not resolve, so this is the whole category. No licence declared. 33 stars.
 - [peopledatalabs-mcp](https://github.com/phxdev1/peopledatalabs-mcp) - Person and company enrichment through People Data Labs. Very low adoption, stale since April 2025, and the only PDL option found. Apache-2.0. 2 stars.
+- [xfeedapi/xfeedapi-mcp](https://github.com/xfeedapi/xfeedapi-mcp) - **Official.** Hosted Streamable HTTP (`mcp.xfeedapi.com/mcp`) and stdio MCP server for public X (Twitter) profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists ([docs](https://xfeedapi.com/docs/hosted-mcp)).
 
 ## SEO and Content
 
