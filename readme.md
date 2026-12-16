@@ -253,6 +253,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [spider-rs/spider](https://github.com/spider-rs/spider) - The Spider Rust crawler itself, not an MCP server. Listed as the parent project behind the Spider Cloud server below. MIT. 2,838 stars.
 - [Syllaby MCP](https://syllaby.io/mcp/) - **Official.** Creators type an idea and get a script, an avatar video with voiceover, and scheduled posts.
 - [Templafy MCP](https://www.templafy.com/home/platform/mcp/) - **Official.** Large companies use it to keep Word and PowerPoint documents on brand with shared templates.
+- [TokPortal MCP](https://github.com/tokportal/tokportal-mcp) - **Official.** Schedule posts and track results on TikTok and Instagram accounts operated by human managers. Content teams can preview the cost of a managed account in a specific country before committing credits, then check how their videos perform.
 - [Typeface MCP](https://www.typeface.ai/mcp) - **Official.** Creates marketing copy and images that follow a large company's brand style and assets.
 - [Upfluence MCP](https://www.upfluence.com/platform/upfluence-mcp) - **Official.** Searches millions of creators, runs influencer campaigns, pays creators, and tracks the sales they drive.
 - [Writesonic MCP](https://writesonic.com/mcp) - **Official.** Shows how often AI chatbots cite your brand, then sends agents to fill content gaps.
