@@ -171,6 +171,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Gojiberry AI MCP](https://help.gojiberry.ai/en/articles/14540015-using-the-gojiberry-mcp-server) - **Official.** Spots warm leads from LinkedIn activity and buying signals, then runs the outreach for you.
 - [Granola MCP](https://docs.granola.ai/help-center/sharing/integrations/mcp) - **Official.** Meeting notepad that expands your quick jottings into complete write-ups, for people stacked with calls.
 - [Harmony.ai MCP](https://docs.harmony.ai/mcp/overview/) - **Official.** Voice agents that take sales calls, qualify leads, book meetings, and hand hot prospects to reps.
+- [HeyAlgo MCP](https://heyalgo.ai/mcp) - **Official.** Hosted OAuth 2.1 MCP server (`ai.heyalgo/mcp`, Official Claude Directory) with 130+ B2B sales tools for dated 90-day buying signals, verified contact lookup, approve-before-send LinkedIn and email sequences, Master Inbox triage, and calendar booking.
 - [HeyReach MCP](https://www.heyreach.io/mcp) - **Official.** Runs LinkedIn outreach from many sender accounts at once, with all replies landing in one inbox.
 - [Highspot MCP](https://highspot.com/product/mcp-server/) - **Official.** Gives reps the right decks, coaching, and next steps for each live deal. Acquired.
 - [Introw MCP](https://www.introw.io/integrations/mcp) - **Official.** Channel teams manage partners, deal registration, and content from Slack and the CRM, no portal.
