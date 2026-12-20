@@ -368,6 +368,7 @@ Help desks and customer success platforms.
 
 - [Fin (Intercom) MCP](https://developers.intercom.com/docs/guides/mcp) - **Official.** Helpdesk whose Fin agent answers customers on chat, email and phone. Now part of Salesforce.
 - [Gainsight MCP](https://support.gainsight.com/gainsight_nxt/AI_Assistants/MCP_Integration/Admin_Guide/Set_Up_Gainsight_CS_MCP_Server_Integration) - **Official.** Customer success software that rates account health and kicks off renewal plays. Acquired.
+- [Peeve MCP](https://docs.peeve.ai/mcp/overview) - **Official.** AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs. Lets an assistant answer and resolve hand-offs, look up customers and work leads.
 - [Planhat MCP](https://docs.planhat.com/mcp) - **Official.** Customer success hub that pulls usage, support, and contract data together and runs agents on it.
 - [Pylon MCP](https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp) - **Official.** B2B customer support tool that gathers chats from Slack, email, and Teams into one list.
 - [Vitally MCP](https://docs.vitally.io/en/articles/15862100-vitally-mcp-server) - **Official.** Gives CS leaders playbooks, shared plans, and health scores built from product and CRM data.
