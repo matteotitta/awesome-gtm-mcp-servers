@@ -157,6 +157,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Aimfox MCP](https://mcp.aimfox.com) - **Official.** Automatic LinkedIn invites and follow-up notes that keep new prospects flowing into your pipeline.
 - [Alta MCP](https://support.altahq.com/en/articles/15517839-connecting-alta-mcp-to-claude) - **Official.** Named AI agents that research prospects, run outreach, qualify inbound leads, and book meetings.
 - [Attention MCP](https://docs.attention.com/mcp/authentication) - **Official.** Call recorder for sales teams that grades each call and handles CRM updates and follow-up emails.
+- [Autotouch AI MCP](https://www.autotouch.ai/docs) - **Official**, hosted at `app.autotouch.ai/api/connected-apps/mcp`. AI-first B2B sales engagement with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences, and 2-way Attio and HubSpot sync.
 - [Avoma MCP](https://help.avoma.com/avoma-mcp-server-user-guide) - **Official.** Records sales calls, then scores deal health and coaches reps from what was said.
 - [Breakcold MCP](https://www.breakcold.com/mcp) - **Official.** CRM for social sellers that shows what prospects post on LinkedIn next to your deals.
 - [Coldreach MCP](https://developer.coldreach.ai/mcp) - **Official.** Watches accounts for intent and fires off personalized outbound at volume when it shows up.
