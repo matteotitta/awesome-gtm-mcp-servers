@@ -359,6 +359,7 @@ Google and Meta now run official servers. LinkedIn Ads is still community-only. 
 - [Sequel MCP](https://sequel.io/platform/mcp-server) - **Official.** Hosts webinars under your company's web address, with AI that recycles talks into clips and posts.
 - [Sitecore MCP](https://doc.sitecore.com/sai/users/sitecoreai/sitecore-marketer-mcp-server/sitecore-marketer-mcp-server.html) - **Official.** Content system for big global brands that runs websites, commerce, and personalization together. Acquired.
 - [Smartlead MCP Server](https://helpcenter.smartlead.ai/en/articles/300-smartlead-mcp-server) - **Official**, hosted. SSE only, with the API key in the URL, so treat the URL like a password. Replaces the community servers this list carried in July, both now archived or abandoned.
+- [Sofia MCP](https://docs.sofia-post.com/en/developers/mcp) - **Official.** Social teams can find campaign images in their Sofia library, schedule posts on LinkedIn and X, and compare engagement after publication. Hosted with OAuth.
 - [Tealium MCP](https://docs.tealium.com/server-side/context-api/managed-mcp-server/) - **Official.** Collects customer data from sites, apps, and offline sources and sends it to marketing tools live.
 - [Zeotap MCP](https://docs.zeotap.com/mcp) - **Official.** Links anonymous customers across devices and adds outside data so large consumer brands target better.
 
