@@ -314,6 +314,7 @@ Google and Meta now run official servers. LinkedIn Ads is still community-only. 
 - [meta-ads-mcp (mikusnuz)](https://github.com/mikusnuz/meta-ads-mcp) - Server for Meta Marketing API v25.0 with 135 tools for Facebook and Instagram campaigns. MIT. 94 stars.
 - [meta-ads-mcp (pipeboard-co)](https://github.com/pipeboard-co/meta-ads-mcp) - The most-starred community Meta Ads option, part of a five-platform family with a hosted remote server and a free plan. Non-standard licence. 1,362 stars.
 - [Moloco MCP](https://developer.moloco.cloud/docs/mcp-getting-started) - **Official.** Machine learning ad buying for apps and connected TV, plus tools for retailer ad networks.
+- [OCTER Ads MCP](https://github.com/octer-ai/octer-ads-dsh) - Lets paid media teams compare weekly spend, clicks and conversions by campaign across linked accounts, including Google Ads and Meta Ads. The open-source DeepSeek Harness plugin connects to OCTER’s hosted server via OAuth and adds a reporting sidebar. Account owners can keep access read-only.
 - [Omneky MCP](https://www.omneky.com/mcp) - **Official.** Paid social marketers feed in one brief and get videos, ad images, and creator-style clips back.
 - [Permutive MCP](https://docs.permutive.com/api/mcp/get_cohort_detail) - **Official.** Publisher audience tool that targets and measures ads without third-party cookies.
 - [Supermetrics MCP](https://mcp.supermetrics.com) - **Official.** Copies campaign numbers from every ad account into spreadsheets or BI tools for marketing reports.
