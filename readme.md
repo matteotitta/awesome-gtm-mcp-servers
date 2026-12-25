@@ -360,6 +360,7 @@ Google and Meta now run official servers. LinkedIn Ads is still community-only. 
 - [Sitecore MCP](https://doc.sitecore.com/sai/users/sitecoreai/sitecore-marketer-mcp-server/sitecore-marketer-mcp-server.html) - **Official.** Content system for big global brands that runs websites, commerce, and personalization together. Acquired.
 - [Smartlead MCP Server](https://helpcenter.smartlead.ai/en/articles/300-smartlead-mcp-server) - **Official**, hosted. SSE only, with the API key in the URL, so treat the URL like a password. Replaces the community servers this list carried in July, both now archived or abandoned.
 - [Tealium MCP](https://docs.tealium.com/server-side/context-api/managed-mcp-server/) - **Official.** Collects customer data from sites, apps, and offline sources and sends it to marketing tools live.
+- [whichprogram MCP](https://www.whichprogram.com/mcp/help) - **Official.** Helps publishers find affiliate programs by country or network. A newsletter editor can filter for recurring commissions, then compare payout terms and cookie windows for two to four programs.
 - [Zeotap MCP](https://docs.zeotap.com/mcp) - **Official.** Links anonymous customers across devices and adds outside data so large consumer brands target better.
 
 ## Support and Success
