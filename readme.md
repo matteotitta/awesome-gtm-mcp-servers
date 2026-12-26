@@ -286,6 +286,7 @@ Site builders, forms, scheduling, and the tools that turn a visit into a meeting
 - [Mixpanel MCP Server](https://docs.mixpanel.com/docs/mcp) - **Official**, hosted at `mcp.mixpanel.com/mcp`. Runs insights, funnel, flow, and retention queries and builds dashboards. No public repo.
 - [PostHog monorepo services/mcp](https://github.com/PostHog/posthog/tree/master/services/mcp) - **Official**, current. PostHog's server now lives in the monorepo, with a hosted endpoint at `mcp.posthog.com`.
 - [PostHog/mcp](https://github.com/PostHog/mcp) - **Official but archived.** The former standalone server, now moved into the monorepo. Historical pointer only. MIT. 151 stars.
+- [SuperMacaw](https://github.com/heyalizaid/supermacaw-plugin) - **Official.** The hosted MCP server lets brand owners compare partner referrals with sales and check the related commissions. OAuth scopes limit each connection to one brand, and proposed changes wait for separate approval. Program data requires verified tracking and a live paid program.
 - [surendranb/google-analytics-mcp](https://github.com/surendranb/google-analytics-mcp) - GA4 data with schema discovery, server-side aggregation, and defaults that reduce data wrangling. Actively maintained. Apache-2.0. 244 stars.
 
 ## Ads
