@@ -212,6 +212,8 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [valueIQ MCP](https://valueiq.ai/mcp) - **Official.** Drafts business cases for live deals and compares rival pricing, for teams without value engineers.
 - [Woodpecker MCP](https://developers.woodpecker.co/docs/mcp/) - **Official.** Cold email tool that sends step-by-step follow-ups automatically so SDRs get more replies.
 
+- [upvotepulse/upvotepulse-mcp](https://github.com/upvotepulse/upvotepulse-mcp) - **Official.** Hosted Streamable HTTP (`upvotepulse.com/mcp`) and stdio MCP server with seven read-only tools for public Reddit posts, search, nested comments, author snapshots, and saved monitor events ([docs](https://upvotepulse.com/mcp/)). Unaffiliated with Reddit, Inc.
+
 ## SEO and Content
 
 - [Ahrefs Remote MCP Server](https://docs.ahrefs.com/mcp/docs/introduction) - **Official**, hosted at `https://api.ahrefs.com/mcp/mcp`. The current path, replacing the archived local server, with no local setup required. Lite plan and up.
