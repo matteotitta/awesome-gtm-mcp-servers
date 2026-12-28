@@ -353,6 +353,7 @@ Google and Meta now run official servers. LinkedIn Ads is still community-only. 
 - [MoEngage MCP](https://moengage.com/docs/mcp) - **Official.** Consumer marketing tool whose agents write campaigns, run tests, and personalize push, SMS, and email.
 - [Optimove MCP](https://developer.optimove.com/docs/optimove-mcp-connector) - **Official.** Plans retention and lifecycle messages across channels using what you know about each customer.
 - [Ortto MCP](https://ortto.com/learn/ortto-mcp-connect-ai-to-your-customer-data-for-smarter-insights/) - **Official.** Marketing automation, customer data, and analytics together, so small teams build email and SMS journeys.
+- [Overdrive Lab MCP](https://overdrivelab.com/claude-code) - **Official**, hosted. Drafts social posts in the brand's voice, queues them for review, and schedules approved posts to connected channels. Requires sign-in to an Overdrive Lab account and provides post-performance reports in Claude Code.
 - [Postscript MCP](https://docs.postscript.io/mcp) - **Official.** Text message marketing for Shopify stores sending SMS and MMS campaigns to shoppers.
 - [resend/resend-mcp](https://github.com/resend/resend-mcp) - **Official.** Sending email and interacting with the Resend API. Note the rename: `resend/mcp-send-email` redirects here. MIT. 580 stars.
 - [Rokt mParticle MCP](https://docs.mparticle.com/mcp) - **Official.** Customer data hub that merges your own data and has AI suggest audiences to launch. Acquired.
