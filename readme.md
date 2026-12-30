@@ -55,6 +55,7 @@ GitHub entries were re-checked against the live GitHub API on 2026-11-11, and ev
 ## Enrichment and Data
 
 - [AI Ark MCP](https://docs.ai-ark.com/mcp) - **Official.** Finds lookalike companies and people across a B2B database using meaning-based search, aimed at GTM engineers.
+- [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp) - **Official.** A product marketer can start with Gmail and ask an agent to find competing services, compare prices and check which brands share a parent company. The hosted server returns dated sources for each comparison. Its ten lookup tools work without a key.
 - [Alysio MCP](https://alysio.ai/mcps) - **Official.** Reps ask questions and trigger automations across GTM tools here instead of opening the CRM.
 - [apify/actor-mcp-servers](https://github.com/apify/actor-mcp-servers) - **Official.** Apify's collection of individual scraper-backed servers published as Actors — a directory rather than a single server. MIT. 21 stars.
 - [apify/apify-mcp-server](https://github.com/apify/apify-mcp-server) - **Official**, at `mcp.apify.com`. The highest-starred server in this list. Exposes thousands of ready-made scrapers to an agent for extracting data from social media, search engines, maps, and e-commerce. Supports OAuth for URL-only connection plus stdio for local use. Formerly cited as `actors-mcp-server`. MIT. 15,675 stars.
