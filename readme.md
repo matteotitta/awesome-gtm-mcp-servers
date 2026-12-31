@@ -159,6 +159,7 @@ Sequencers, dialers, sales engagement, and conversation intelligence.
 - [Attention MCP](https://docs.attention.com/mcp/authentication) - **Official.** Call recorder for sales teams that grades each call and handles CRM updates and follow-up emails.
 - [Avoma MCP](https://help.avoma.com/avoma-mcp-server-user-guide) - **Official.** Records sales calls, then scores deal health and coaches reps from what was said.
 - [Breakcold MCP](https://www.breakcold.com/mcp) - **Official.** CRM for social sellers that shows what prospects post on LinkedIn next to your deals.
+- [Coherta MCP](https://github.com/Coherta/cursor) - **Official.** Sales reps can search public professional profiles before signing in. Connect a Coherta Extended workspace with OAuth to review lead lists and compare LinkedIn post engagement alongside active campaigns.
 - [Coldreach MCP](https://developer.coldreach.ai/mcp) - **Official.** Watches accounts for intent and fires off personalized outbound at volume when it shows up.
 - [DevRev MCP](https://developer.devrev.ai/airsync/mcp) - **Official.** Puts customer support, CRM, and product engineering work in one shared system for software companies.
 - [Dialfyne MCP](https://dialfyne.com/mcp) - **Official.** Power dialing, email, and AI practice calls for SDR teams, paid by the minute.
