@@ -144,6 +144,7 @@ GitHub entries were re-checked against the live GitHub API on 2026-11-11, and ev
 - [Wappalyzer MCP](https://www.wappalyzer.com/docs/integrations/mcp/) - **Official.** Looks up which website builder, analytics, and shop software any company's site runs.
 - [WhiteWhale MCP](https://www.getwhitewhale.com/integrations/mcp) - **Official.** Watches accounts for the signals you choose and posts cited alerts to Slack or your CRM.
 - [Wynter MCP](https://wynter.com/docs/mcp) - **Official.** Tests your messaging and landing pages with real B2B buyers and scores how clear it is.
+- [xfeedapi/xfeedapi-mcp](https://github.com/xfeedapi/xfeedapi-mcp) - **Official.** Hosted Streamable HTTP (`mcp.xfeedapi.com/mcp`) and stdio MCP server for public X (Twitter) profiles, timelines, advanced search, batch tweets, replies, followers, trends, and lists ([docs](https://xfeedapi.com/docs/hosted-mcp)).
 - [ZenRows MCP](https://docs.zenrows.com/integrations/mcp/anthropic-claude-api) - **Official.** Scraping service that slips past anti-bot defenses, loads dynamic pages, and hands back clean data.
 - [ZoomInfo MCP](https://gtm.ai/docs/mcp) - **Official.** B2B database of checked contacts, company records and buying intent for sales and RevOps teams.
 
